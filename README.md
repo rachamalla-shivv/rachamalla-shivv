@@ -38,6 +38,9 @@ I build hands-on projects around AWS infrastructure, Infrastructure as Code, con
 # 🚀 Featured DevOps Projects
 
 ## 🛒 Roboshop DevOps Infrastructure
+# Roboshop 3 Tier Architecture
+
+![alt text](roboshop.jpg)
 
 **AWS · Terraform · Ansible · Linux · Docker · Kubernetes**
 
